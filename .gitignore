@@ -1,0 +1,6 @@
+# Données Freddie Mac / Deloitte : jamais publiées
+donnees/*
+!donnees/README.md
+sorties/
+__pycache__/
+.DS_Store
